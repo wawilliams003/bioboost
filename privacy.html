@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bio Boost – Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for Bio Boost" />
+  <style>
+    :root{
+      --bg:#ffffff; --fg:#111827; --muted:#6b7280; --card:#f9fafb; --line:#e5e7eb; --brand:#2563eb;
+    }
+    @media (prefers-color-scheme: dark){
+      :root{ --bg:#0b0f14; --fg:#f3f4f6; --muted:#9ca3af; --card:#111827; --line:#1f2937; --brand:#60a5fa; }
+    }
+    *{ box-sizing:border-box }
+    body{
+      margin:0; font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;
+      background:var(--bg); color:var(--fg);
+    }
+    header{
+      padding:40px 20px 14px; text-align:center; border-bottom:1px solid var(--line);
+      background:linear-gradient(180deg, rgba(37,99,235,.06), transparent 70%);
+    }
+    h1{ margin:0 0 8px; font-size:28px; }
+    .sub{ color:var(--muted); font-size:14px }
+    main{ max-width:900px; margin:0 auto; padding:32px 20px 80px }
+    section{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; margin:16px 0 }
+    h2{ font-size:20px; margin:0 0 8px }
+    h3{ font-size:16px; margin:18px 0 6px }
+    ul{ margin:8px 0 0 18px }
+    a{ color:var(--brand); text-decoration:none }
+    a:hover{ text-decoration:underline }
+    .pill{ display:inline-block; font-size:12px; color:var(--muted); border:1px solid var(--line);
+      padding:4px 8px; border-radius:999px; margin:8px 0 0 }
+    footer{ text-align:center; color:var(--muted); font-size:13px; padding:24px 20px 60px }
+    .small{ font-size:13px; color:var(--muted) }
+    .grid{ display:grid; grid-template-columns:1fr; gap:12px }
+    @media (min-width:760px){ .grid{ grid-template-columns:1fr 1fr } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Privacy Policy</h1>
+    <div class="sub">for <strong>Bio Boost</strong></div>
+    <div class="pill">Effective: <span id="eff">2025-11-06</span></div>
+  </header>
+
+  <main>
+    <section>
+      <p>
+        This Privacy Policy explains how <strong>Bio Boost</strong> (“we”, “us”, “our”) collects, uses, and shares information
+        when you use our iOS app and related services. By using Bio Boost, you agree to this Policy.
+      </p>
+    </section>
+
+    <section>
+      <h2>What Bio Boost Does</h2>
+      <p>
+        Bio Boost helps you craft short, high-quality bios from <em>text you enter</em> or <em>photos you choose</em>.
+        The app offers <strong>4 free bios</strong>, then a <strong>$4.99 weekly subscription</strong> for unlimited bios.
+      </p>
+    </section>
+
+    <section class="grid">
+      <div>
+        <h2>Information We Collect</h2>
+        <h3>Content You Provide</h3>
+        <ul>
+          <li>Text you type to generate a bio.</li>
+          <li>Photos you select to inspire a photo-based bio.</li>
+        </ul>
+        <h3>Usage & Diagnostics</h3>
+        <ul>
+          <li>Basic interaction events (e.g., generate tapped, success/failure, feature usage count).</li>
+          <li>Crash logs and performance metrics (via Apple / OS-level diagnostics).</li>
+        </ul>
+        <h3>Purchase Data</h3>
+        <ul>
+          <li>Subscription status and purchase receipts handled by Apple’s In-App Purchase framework.</li>
+        </ul>
+      </div>
+      <div>
+        <h2>How We Use Information</h2>
+        <ul>
+          <li>Generate bios and improve suggestions.</li>
+          <li>Operate, maintain, and enhance the app’s features and reliability.</li>
+          <li>Process subscriptions and verify access using Apple’s systems.</li>
+          <li>Prevent abuse and ensure fair use after the 4 free bios.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Photo Handling & AI Providers</h2>
+      <p>
+        When you generate a photo-based bio, your chosen photo may be transmitted <span class="small">(via secure TLS)</span>
+        to an AI service (e.g., Google Gemini or OpenAI) solely to create your bio text. We do <strong>not</strong> sell your
+        photos or personal information.
+      </p>
+      <ul>
+        <li><strong>Processing purpose:</strong> analyze the photo’s general aesthetic/vibe to produce a bio; no identity matching.</li>
+        <li><strong>Storage:</strong> By default, photos are not permanently stored on our servers. If the app offers “Save” or “History,” the image or a compressed copy may be stored locally on your device (or in iCloud if you enable it).</li>
+        <li><strong>No facial recognition:</strong> We do not attempt to identify who you are in a photo.</li>
+      </ul>
+      <p class="small">
+        AI providers process content under their own terms & policies. See:
+        <a href="https://ai.google.dev/" target="_blank" rel="noopener">Google AI</a> and
+        <a href="https://openai.com/policies" target="_blank" rel="noopener">OpenAI Policies</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Data Sharing</h2>
+      <ul>
+        <li><strong>With AI vendors:</strong> Text and images you submit for generation are shared with the selected AI provider to create the bio.</li>
+        <li><strong>With Apple:</strong> Purchase and subscription status are verified by Apple’s App Store infrastructure.</li>
+        <li><strong>With analytics / crash tools:</strong> We may use privacy-respecting diagnostics to improve stability.</li>
+      </ul>
+      <p>We do <strong>not</strong> sell your personal information.</p>
+    </section>
+
+    <section>
+      <h2>Retention</h2>
+      <ul>
+        <li><strong>Generated bios:</strong> May be kept in your local “History” until you delete them.</li>
+        <li><strong>Photos:</strong> Not retained by us unless you save them to history or iCloud; otherwise they’re used transiently for generation.</li>
+        <li><strong>Receipts:</strong> Kept as required for subscription validation and fraud prevention.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Children</h2>
+      <p>Bio Boost is not intended for children under 13. If we learn we inadvertently collected data from a child under 13, we will delete it.</p>
+    </section>
+
+    <section>
+      <h2>Security</h2>
+      <p>We use reasonable technical and organizational measures, including encrypted transport (TLS), to protect your data. No method is 100% secure.</p>
+    </section>
+
+    <section>
+      <h2>Your Choices</h2>
+      <ul>
+        <li>Use the app with text only; photos are optional.</li>
+        <li>Delete bios or photos you’ve saved in the app’s history.</li>
+        <li>Request deletion or ask questions via email (see Contact).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Subscription & Billing</h2>
+      <p>
+        <strong>Price:</strong> $4.99 per week after 4 free bios.  
+        <strong>Billing:</strong> Payment is charged to your Apple ID at confirmation of purchase.  
+        <strong>Auto-renewal:</strong> Subscriptions renew weekly unless canceled at least 24 hours before the end of the current period.  
+        <strong>Manage:</strong> You can manage or cancel your subscription in your App Store account settings.  
+        <strong>Trial:</strong> Any unused portion of a free trial (if offered) is forfeited when you purchase.
+      </p>
+    </section>
+
+    <section>
+      <h2>International Users</h2>
+      <p>Your information may be processed in the country where our service providers operate. By using Bio Boost, you consent to such processing.</p>
+    </section>
+
+    <section>
+      <h2>Changes to This Policy</h2>
+      <p>We may update this Policy from time to time. We will post the updated date at the top of this page. Material changes may be communicated in-app.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>
+        Questions or requests? Email us at
+        <a href="mailto:youremail@example.com">wawilliams@me.com</a>.
+      </p>
+      <p class="small">Please include “Bio Boost – Privacy” in the subject line.</p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Bio Boost. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
